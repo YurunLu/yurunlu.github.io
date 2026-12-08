@@ -9,7 +9,7 @@
   };
   const selectedWork = [
     {
-      role: "共同第一作者",
+      role: "第一作者",
       summary: "我们开发了 CGMformer 预训练 Transformer 模型，从连续葡萄糖监测数据中学习个体血糖动态的表征。",
       details: "我们结合自监督预训练与面向具体任务的微调，支持糖尿病及其并发症筛查、非糖尿病人群分型，以及个体餐后血糖反应预测。"
     },

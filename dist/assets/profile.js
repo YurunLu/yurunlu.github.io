@@ -12,7 +12,7 @@ window.ACADEMIC_PROFILE = {
   ],
   selectedWork: [
     {
-      label: "CGMformer", venue: "National Science Review · 2025", role: "Co-first author",
+      label: "CGMformer", venue: "National Science Review · 2025", role: "First author",
       title: "A pretrained transformer model for decoding individual glucose dynamics from continuous glucose monitoring data",
       summary: "We developed CGMformer, a pretrained transformer that learns representations of individual glucose dynamics from continuous glucose monitoring data.",
       details: "We combined self-supervised pretraining with task-specific fine-tuning to support screening for diabetes and its complications, subtyping of non-diabetic individuals, and prediction of individual postprandial glucose responses.",
@@ -34,9 +34,9 @@ window.ACADEMIC_PROFILE = {
     }
   ],
   publications: [
-    { year: 2026, type: "journal", title: "GRaSP: multi-relation gene regulatory network inference from single-cell multi-omics without experimental edge supervision", authors: "Ziyu Xu, Yurun Lu, Shangwu Feng, Liang Wang, Qiang Liu and Liang Wang", venue: "Briefings in Bioinformatics", details: "27(6), bbag661", doi: "10.1093/bib/bbag661", code: "https://github.com/EdwardCurry/GRaSP" },
+    { year: 2026, type: "journal", title: "GRaSP: multi-relation gene regulatory network inference from single-cell multi-omics without experimental edge supervision", authors: "Ziyu Xu†, Yurun Lu†, Shangwu Feng, Liang Wang, Qiang Liu and Liang Wang", venue: "Briefings in Bioinformatics", details: "27(6), bbag661", doi: "10.1093/bib/bbag661", code: "https://github.com/EdwardCurry/GRaSP", cofirst: true },
     { year: 2026, type: "journal", title: "Influence of fibroblast growth factor 21 on delayed glycemic improvement following acute exercise in type 2 diabetes mellitus", authors: "Ying Zhang†, Dan Liu†, Yurun Lu†, Piao Kang†, Xinyu Liu, Qinyi Wang, Anran Chen, et al.", venue: "Diabetes & Metabolism Journal", details: "50(4), 770–784", doi: "10.4093/dmj.2024.0814", cofirst: true },
-    { year: 2025, type: "journal", title: "A pretrained transformer model for decoding individual glucose dynamics from continuous glucose monitoring data", authors: "Yurun Lu†, Dan Liu†, Zhongming Liang†, Rui Liu, Pei Chen, Yitong Liu, Jiachen Li, et al.", venue: "National Science Review", details: "12(5), nwaf039", doi: "10.1093/nsr/nwaf039", code: "https://github.com/YurunLu/CGMformer", cofirst: true },
+    { year: 2025, type: "journal", title: "A pretrained transformer model for decoding individual glucose dynamics from continuous glucose monitoring data", authors: "Yurun Lu, Dan Liu, Zhongming Liang, Rui Liu, Pei Chen, Yitong Liu, Jiachen Li, et al.", venue: "National Science Review", details: "12(5), nwaf039", doi: "10.1093/nsr/nwaf039", code: "https://github.com/YurunLu/CGMformer" },
     { year: 2025, type: "journal", title: "A pancreatic cancer organoid biobank links multi-omics signatures to therapeutic response and clinical evaluation of statin combination therapy", authors: "Yunguang Li†, Shijie Tang†, Huan Wang†, Hongwen Zhu†, Yurun Lu†, Yehan Zhang†, Shiwei Guo†, et al.", venue: "Cell Stem Cell", details: "32(9), 1369–1389.e14", doi: "10.1016/j.stem.2025.07.008", code: "https://github.com/YurunLu/HNetDig", cofirst: true },
     { year: 2025, type: "journal", title: "Identifying Rarely Mutated Cancer Genes by Heterogeneous Network Embedding", authors: "Yurun Lu, Songmao Zhang and Yong Wang", venue: "CSIAM Transactions on Life Sciences", details: "1(1), 22–44", doi: "10.4208/csiam-ls.SO-2024-0002", code: "https://github.com/YurunLu/MutNet" },
     { year: 2025, type: "journal", title: "Genome diversity and signatures of natural selection in mainland Southeast Asia", authors: "Yaoxi He, Xiaoming Zhang, Min-Sheng Peng, Yu-Chun Li, et al. (including Yurun Lu)", venue: "Nature", details: "643, 417–426", doi: "10.1038/s41586-025-08998-w" },
